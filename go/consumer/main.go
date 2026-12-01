@@ -10,7 +10,7 @@ import (
 
 	"github.com/segmentio/kafka-go"
 
-	"kafka-examples/go/internal/config"
+	"github.com/Ruslan-Shevyrev/kafka-examples/go/internal/config"
 )
 
 func main() {

@@ -1,4 +1,4 @@
-module kafka-examples/go
+module github.com/Ruslan-Shevyrev/kafka-examples/go
 
 go 1.23.0
 
